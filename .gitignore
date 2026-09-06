@@ -1,0 +1,11 @@
+.venv/
+.runtime/
+.env
+.uv-cache/
+models/*.bin
+models/*.download
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.DS_Store
